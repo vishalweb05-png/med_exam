@@ -1,0 +1,7 @@
+[09-Aug-2025 18:12:30 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.28. in /home2/medexamgurucolor/public_html/med_exam_guru/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home2/medexamgurucolor/public_html/med_exam_guru/vendor/composer/autoload_real.php(25): require()
+#1 /home2/medexamgurucolor/public_html/med_exam_guru/vendor/autoload.php(22): ComposerAutoloaderInitdcbbd52cf3c38d0f1b88e12d39e47db7::getLoader()
+#2 /home2/medexamgurucolor/public_html/med_exam_guru/public/index.php(34): require('/home2/medexamg...')
+#3 {main}
+  thrown in /home2/medexamgurucolor/public_html/med_exam_guru/vendor/composer/platform_check.php on line 22

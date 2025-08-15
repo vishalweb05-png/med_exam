@@ -1,0 +1,50 @@
+# Node artifact files
+node_modules/
+dist/
+
+# Laravel specific
+/vendor/
+
+# Environment files
+.env
+.env.example
+
+# Composer files
+composer.lock
+composer.phar
+
+# NPM/Yarn files
+package-lock.json
+yarn.lock
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Misc
+/nbproject/private/
+.editorconfig
+.gitattributes
+phpunit.xml
+tests/
+vite.config.js
+
+# Ignore common binary/media files
+*.class
+*.py[cod]
+*.log
+*.jar
+*.app
+*.exe
+*.war
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
+
+# Optional: Ignore README if not needed
+README.md
